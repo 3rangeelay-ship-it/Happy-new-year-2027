@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="ur" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#08051d">
+<title>Happy New Year 2027 — Celebration</title>
+<style>
+:root{--gold:#ffe29a;--pink:#ff69b4;--cyan:#7beaff;--violet:#a98bff}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;color:#fff;font-family:Tahoma,Arial,sans-serif;background:radial-gradient(ellipse at 50% -10%,#593080 0,#211447 35%,#090b25 72%,#030510 100%);overflow-x:hidden;text-align:center}
+#sky,#sparkles{position:fixed;inset:0;width:100%;height:100%;pointer-events:none}
+#sky{z-index:0}#sparkles{z-index:1;opacity:.45}
+main{position:relative;z-index:2;width:min(94%,720px);margin:auto;padding:26px 0 55px}
+.eyebrow{letter-spacing:3px;color:var(--gold);font-size:11px;text-shadow:0 0 12px #ffce67}
+h1{font-size:clamp(42px,10vw,76px);line-height:1.02;margin:14px 0;color:#fff1b9;text-shadow:0 0 12px #ffdc79,0 0 34px #ff8f4b,0 5px 0 #8d397a}
+.sub{color:#f0e4ff;line-height:1.9}
+.glass{background:linear-gradient(145deg,#ffffff1c,#ffffff08);border:1px solid #ffe4a64d;border-radius:26px;padding:22px;box-shadow:0 18px 55px #0008, inset 0 1px #ffffff26;backdrop-filter:blur(14px);margin:20px 0}
+button,input{font:inherit}
+button{border:0;border-radius:999px;padding:13px 22px;font-weight:bold;cursor:pointer;transition:.22s}
+button:hover{transform:translateY(-3px) scale(1.025);filter:brightness(1.12)}
+.primary{color:#351342;background:linear-gradient(100deg,#fff0b6,#ffc45f 55%,#ff8d9f);box-shadow:0 7px 25px #ffb64d55}
+.gift{font-size:76px;background:none;padding:8px;filter:drop-shadow(0 0 22px #ff5ca8);animation:bob 1.5s ease-in-out infinite}
+@keyframes bob{50%{transform:translateY(-12px) rotate(5deg)}}
+.hidden{display:none!important}
+input{width:100%;padding:15px;border-radius:15px;border:1px solid #ffffff50;background:#0a0b29;color:#fff;outline:none;margin:10px 0 14px;text-align:center}
+input::placeholder{color:#c5b9df}
+.card{position:relative;overflow:hidden;border:2px solid #ffe6a4;border-radius:26px;padding:32px 20px;background:radial-gradient(circle at 50% 0,#873d8c,#32165e 48%,#101b50 100%);box-shadow:0 0 18px #ffdb8c88,0 0 55px #c45aff55,inset 0 0 35px #ffffff12}
+.card:before{content:"";position:absolute;inset:8px;border:1px solid #ffe5a477;border-radius:19px;pointer-events:none}
+.card h2{font-size:clamp(31px,8vw,53px);color:#fff0b2;margin:23px 0 12px;text-shadow:0 0 20px #ffb947}
+.card .from{font-size:20px;color:#fff;margin:14px 0}
+.card p{line-height:2;color:#fff4e4;margin:9px auto;max-width:500px}
+.card .ornament{font-size:27px;letter-spacing:7px}
+.share-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:16px}
+.whatsapp{background:#20c66a;color:#fff}.facebook{background:#1877f2;color:#fff}.copy{background:#fff0c9;color:#32203c}
+.linkbox{direction:ltr;word-break:break-all;background:#090d24;border:1px solid #ffffff2b;border-radius:12px;padding:12px;font-size:12px;margin-top:12px;color:#cdeaff}
+#intro{position:fixed;inset:0;z-index:8;background:#050416ed;display:grid;place-items:center;padding:20px}
+.popup{width:min(94%,440px);border:1px solid #ffdc8a;border-radius:28px;padding:28px 20px;background:radial-gradient(circle at 50% 0,#66317a,#211447 60%,#0a1231);box-shadow:0 0 65px #ffcf7066}
+.year{font-size:clamp(65px,18vw,92px);font-weight:900;color:var(--gold);text-shadow:0 0 12px #fff1b0,0 0 34px #ff9e4a}
+.small{font-size:13px;color:#d8d0ef;line-height:1.9}
+.scene{position:relative;height:170px;margin:8px auto 0;max-width:480px;display:flex;align-items:end;justify-content:space-around;overflow:hidden}
+.kid{font-size:64px;position:relative;filter:drop-shadow(0 6px 9px #0008);animation:cheer 1.7s ease-in-out infinite}
+.kid:nth-child(2){animation-delay:.35s}.kid:nth-child(3){animation-delay:.7s}
+@keyframes cheer{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-11px) rotate(5deg)}}
+.kid-label{font-size:11px;color:#ffe9b0;display:block;margin-top:-3px}
+.confetti{position:absolute;top:0;font-size:20px;animation:fall 4s linear infinite}
+@keyframes fall{0%{transform:translateY(-40px) rotate(0);opacity:0}15%{opacity:1}100%{transform:translateY(200px) rotate(360deg);opacity:0}}
+footer{font-size:12px;color:#b9afd5;margin-top:26px}
+.pulse{animation:pulse 2.5s ease-in-out infinite}
+@keyframes pulse{50%{text-shadow:0 0 22px #ffb9df,0 0 42px #ff9e4a}}
+</style>
+</head>
+<body>
+<canvas id="sky"></canvas><canvas id="sparkles"></canvas>
+<div id="intro"><div class="popup">
+ <div class="eyebrow">✨ THE COUNTDOWN TO NEW BEGINNINGS ✨</div>
+ <div class="year">2026</div>
+ <p class="sub">یادوں سے بھرے سال کو الوداع، خوشیوں سے بھرے نئے سال کو خوش آمدید!</p>
+ <div style="font-size:42px;margin:5px">🎆 🎇 🎉</div>
+ <p style="color:var(--gold);font-weight:bold">🎁 گفٹ کارڈ پر کلک کریں اور اپنا تحفہ حاصل کریں</p>
+ <button class="primary" id="openGift">🎁 گفٹ کارڈ کھولیں</button>
+</div></div>
+<main>
+ <div class="eyebrow">✦ LET THE CELEBRATION BEGIN ✦</div>
+ <h1 class="pulse">Happy New Year<br>2027</h1>
+ <p class="sub">نیا سال، نئی امیدیں، نئی خوشیاں — آئیے مل کر جشن منائیں!</p>
+ <div class="scene" aria-label="بچے نئے سال کا جشن منا رہے ہیں">
+  <div><div class="kid">🧒🏻</div><span class="kid-label">🎉 خوشی</span></div>
+  <div><div class="kid">👧🏻</div><span class="kid-label">🎊 جشن</span></div>
+  <div><div class="kid">🧑🏽</div><span class="kid-label">✨ مسکراہٹ</span></div>
+  <span class="confetti" style="left:8%;animation-delay:.2s">🎊</span><span class="confetti" style="left:48%;animation-delay:1.4s">✨</span><span class="confetti" style="left:83%;animation-delay:2s">🎉</span>
+ </div>
+ <section class="glass" id="giftSection">
+  <div class="eyebrow">A SPECIAL SURPRISE FOR YOU</div>
+  <p style="color:var(--gold);font-weight:bold">آپ کے لیے ایک خاص تحفہ</p>
+  <button class="gift" id="giftButton" aria-label="گفٹ کارڈ کھولیں">🎁</button>
+  <div class="small">گفٹ باکس پر کلک کریں اور اپنی نیو ایئر وش دیکھیں</div>
+ </section>
+ <section class="glass hidden" id="greetingSection">
+  <div class="card">
+   <div class="ornament">✦ 🎆 ✦ 🎇 ✦</div>
+   <div class="eyebrow">A WISH FROM THE HEART</div>
+   <h2>Happy New Year 2027</h2>
+   <div class="from" id="fromText">آپ کے لیے نیک تمنائیں</div>
+   <p>دعا ہے کہ 2027 آپ کی زندگی میں خوشیوں کے نئے رنگ، کامیابی کے نئے راستے، صحت، سکون اور بے شمار خوبصورت لمحے لے کر آئے۔</p>
+   <p>آپ کا ہر خواب حقیقت بنے اور ہر دن مسکراہٹوں سے روشن ہو۔</p>
+   <div class="ornament">🥂 💖 🎆</div>
+  </div>
+ </section>
+ <section class="glass">
+  <h3 style="color:var(--gold)">اپنا نام درج کریں</h3>
+  <p class="small">اپنے نام کا کارڈ بنائیں اور یہ مبارک باد اپنے دوستوں تک پہنچائیں۔</p>
+  <input id="senderName" maxlength="40" placeholder="اپنا نام یہاں لکھیں" autocomplete="name">
+  <button class="primary" id="createCard">✨ اپنے نام کا کارڈ کریئیٹ کریں ✨</button>
+  <div id="shareArea" class="hidden">
+   <p style="color:var(--gold);margin-top:20px">آپ کا کارڈ تیار ہے! اسے شیئر کریں:</p>
+   <div class="share-row"><button class="whatsapp" id="shareWA">WhatsApp</button><button class="facebook" id="shareFB">Facebook</button></div>
+   <div class="small" style="margin-top:15px">یا یہ لنک کاپی کرکے کہیں بھی شیئر کریں:</div>
+   <div class="linkbox" id="shareLink"></div>
+   <button class="copy" id="copyLink" style="margin-top:10px">لنک کاپی کریں</button>
+  </div>
+ </section>
+ <section class="glass" aria-label="Sponsored advertisement" style="margin-top:24px">
+  <div class="eyebrow">SPONSORED</div>
+  <div style="min-height:90px;display:grid;place-items:center">
+   <script async fetchpriority="high" data-cfasync="false" src="https://bicea.org/21/a6f6bffd52c56f65fc8b9fe1a2132aff"></script>
+   <div id="container-a6f6bffd52c56f65fc8b9fe1a2132aff"></div>
+  </div>
+ </section>
+ <footer>Made with love • Sparkle into 2027 ✨</footer>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+function getSender(){return new URLSearchParams(location.search).get('from')||''}
+function showCard(name){$('fromText').textContent=name?`${name} کی طرف سے آپ کو نئے سال کی مبارک باد!`:'آپ کے لیے نیک تمنائیں';$('greetingSection').classList.remove('hidden');$('giftSection').classList.add('hidden');launchBurst(innerWidth*.5,innerHeight*.38);}
+const incoming=getSender();
+if(incoming)$('fromText').textContent=`${incoming} کی طرف سے آپ کو نئے سال کی مبارک باد!`;
+$('openGift').onclick=()=>{$('intro').classList.add('hidden');launchBurst(innerWidth/2,innerHeight/2);};
+$('giftButton').onclick=()=>showCard(incoming);
+$('createCard').onclick=()=>{
+ const name=$('senderName').value.trim();if(!name){$('senderName').focus();$('senderName').placeholder='پہلے اپنا نام درج کریں';return;}
+ const url=new URL(location.href);url.search='';url.searchParams.set('from',name);const link=url.toString();
+ $('shareLink').textContent=link;$('shareArea').classList.remove('hidden');
+ const msg=`${name} کی طرف سے آپ کو Happy New Year 2027 مبارک ہو! اپنا گفٹ کارڈ کھولیں: ${link}`;
+ $('shareWA').onclick=()=>window.open('https://wa.me/?text='+encodeURIComponent(msg),'_blank','noopener');
+ $('shareFB').onclick=()=>window.open('https://www.facebook.com/sharer/sharer.php?u='+encodeURIComponent(link),'_blank','noopener');
+ $('copyLink').onclick=async()=>{try{await navigator.clipboard.writeText(link);$('copyLink').textContent='لنک کاپی ہوگیا ✓';}catch(e){prompt('یہ لنک کاپی کریں:',link);}};
+};
+const sky=$('sky'),ctx=sky.getContext('2d'),spark=$('sparkles'),sctx=spark.getContext('2d');let W=0,H=0,rockets=[],particles=[],stars=[];
+function resize(){W=sky.width=spark.width=innerWidth;H=sky.height=spark.height=innerHeight;stars=Array.from({length:105},()=>({x:Math.random()*W,y:Math.random()*H,r:Math.random()*1.6+.3,a:Math.random()*6}));}
+function launchBurst(x=Math.random()*W,y=Math.random()*H*.48){const hue=[42,190,280,330,10,55][Math.floor(Math.random()*6)];for(let i=0;i<78;i++){let a=Math.PI*2*i/78+Math.random()*.08,sp=1.2+Math.random()*4.2;particles.push({x,y,vx:Math.cos(a)*sp,vy:Math.sin(a)*sp,life:65+Math.random()*25,max:90,hue,size:1.5+Math.random()*2.2});}}
+function launchRocket(){rockets.push({x:W*(.12+Math.random()*.76),y:H+5,vx:(Math.random()-.5)*1.8,vy:-5-Math.random()*3,target:H*(.16+Math.random()*.34),hue:[42,190,280,330,10][Math.floor(Math.random()*5)]});}
+function frame(){
+ ctx.clearRect(0,0,W,H);
+ for(const s of stars){s.a+=.025;ctx.globalAlpha=.35+.35*Math.sin(s.a);ctx.fillStyle='#fff2c2';ctx.beginPath();ctx.arc(s.x,s.y,s.r,0,Math.PI*2);ctx.fill();}
+ for(let i=rockets.length-1;i>=0;i--){let r=rockets[i];r.x+=r.vx;r.y+=r.vy;r.vy+=.035;ctx.globalAlpha=1;ctx.fillStyle=`hsl(${r.hue} 100% 75%)`;ctx.beginPath();ctx.arc(r.x,r.y,2.5,0,7);ctx.fill();if(r.y<=r.target||r.vy>0){launchBurst(r.x,r.y);rockets.splice(i,1);}}
+ for(let i=particles.length-1;i>=0;i--){let p=particles[i];p.x+=p.vx;p.y+=p.vy;p.vx*=.985;p.vy=p.vy*.985+.025;p.life--;ctx.globalAlpha=Math.max(0,p.life/p.max);ctx.fillStyle=`hsl(${p.hue} 100% 68%)`;ctx.shadowBlur=12;ctx.shadowColor=ctx.fillStyle;ctx.beginPath();ctx.arc(p.x,p.y,p.size,0,7);ctx.fill();if(p.life<=0)particles.splice(i,1);}
+ ctx.shadowBlur=0;ctx.globalAlpha=1;requestAnimationFrame(frame);
+}
+let last=0;function autoFire(t){if(t-last>850+Math.random()*750){launchRocket();last=t;}requestAnimationFrame(autoFire);}
+resize();frame();requestAnimationFrame(autoFire);setInterval(()=>launchBurst(Math.random()*W,Math.random()*H*.45),4200);addEventListener('resize',resize);
+</script>
+<script data-cfasync="false" src="https://afders.org/1/ed9811bd8a67a88695779d630f6fba76"></script>
+</body></html>
